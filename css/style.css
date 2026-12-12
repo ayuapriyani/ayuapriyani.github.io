@@ -141,27 +141,10 @@ nav a:focus-visible {
   color: var(--emerald);
 }
 
-/* Facts strip */
-.facts { background: var(--pink); }
-.facts-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-  padding-block: 1.75rem;
-}
-.fact strong {
-  display: block;
-  font-family: var(--font-heading);
-  font-size: 1.35rem;
-  color: var(--emerald);
-}
-.fact span { font-size: 0.95rem; }
-
 /* Small screens */
 @media (max-width: 52rem) {
   .hero-grid { grid-template-columns: 1fr; gap: 2rem; }
   .hero-visual { min-height: 18rem; }
-  .facts-grid { grid-template-columns: 1fr; gap: 1rem; }
 }
 
 /* Motion (skipped for visitors who prefer reduced motion) */
