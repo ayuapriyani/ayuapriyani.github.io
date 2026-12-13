@@ -102,29 +102,30 @@ nav a:focus-visible {
 .btn-outline { color: var(--emerald); border-color: var(--emerald); }
 .btn-outline:hover { background: var(--emerald); color: #fff; }
 
-/* Hero visual: arched photo with two offset arches of the same shape.
-   .blob-pink = solid burgundy arch (bottom right),
-   .blob-lilac = emerald outline arch (top left). */
+/* Hero visual: rounded photo card with two solid shapes behind it.
+   .blob-pink = burgundy card (top right),
+   .blob-lilac = emerald circle (bottom left). */
 .hero-visual {
   position: relative;
   justify-self: center;
   width: min(100%, 19rem);
   aspect-ratio: 4 / 5;
-  margin: 1.25rem;
+  margin: 1.75rem;
 }
-.blob {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  border-radius: var(--arch);
-}
+.blob { position: absolute; z-index: 0; }
 .blob-pink {
+  inset: 0;
   background: var(--burgundy);
-  transform: translate(1.1rem, 1.1rem);
+  border-radius: 1.75rem;
+  transform: translate(1.25rem, -1.25rem);
 }
 .blob-lilac {
-  border: 3px solid var(--emerald);
-  transform: translate(-1.1rem, -1.1rem);
+  width: 46%;
+  aspect-ratio: 1;
+  left: -14%;
+  bottom: -9%;
+  background: var(--emerald);
+  border-radius: 50%;
 }
 .photo-frame {
   position: relative;
@@ -135,7 +136,7 @@ nav a:focus-visible {
   height: 100%;
   overflow: hidden;
   background: #fff;
-  border-radius: var(--arch);
+  border-radius: 1.75rem;
 }
 .photo-frame img {
   display: block;
